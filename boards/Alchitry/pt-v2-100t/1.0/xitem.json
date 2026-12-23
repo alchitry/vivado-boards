@@ -1,0 +1,37 @@
+{
+  "config": {
+    "items": [
+      {
+        "infra": {
+          "name": "pt-v2-100t",
+          "display": "Alchitry Pt V2 100T",
+          "revision": "1.0",
+          "description": "Alchitry Pt V2 Artix-7 (XC7A100T-2) FPGA development board with 256 MB DDR3L",
+          "company": "alchitry.com",
+          "company_display": "Alchitry",
+          "author": "Alchitry",
+          "contributors": [
+            {
+              "group": "Alchitry",
+              "url": "https://alchitry.com"
+            }
+          ],
+          "category": "Single Part",
+          "website": "https://alchitry.com",
+          "search-keywords": [
+            "pt-v2-100t",
+            "pt-v2",
+            "alchitry",
+            "alchitry.com",
+            "artix-7",
+            "xc7a100t",
+            "board",
+            "Single Part"
+          ]
+        }
+      }
+    ]
+  },
+  "_major": 1,
+  "_minor": 0
+}
