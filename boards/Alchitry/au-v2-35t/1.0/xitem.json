@@ -1,0 +1,37 @@
+{
+  "config": {
+    "items": [
+      {
+        "infra": {
+          "name": "au-v2-35t",
+          "display": "Alchitry Au V2 35T",
+          "revision": "1.0",
+          "description": "Alchitry Au V2 Artix-7 (XC7A35T-2) FPGA development board with 256 MB DDR3L",
+          "company": "alchitry.com",
+          "company_display": "Alchitry",
+          "author": "Alchitry",
+          "contributors": [
+            {
+              "group": "Alchitry",
+              "url": "https://alchitry.com"
+            }
+          ],
+          "category": "Single Part",
+          "website": "https://alchitry.com/boards/au/",
+          "search-keywords": [
+            "au-v2-35t",
+            "au-v2",
+            "alchitry",
+            "alchitry.com",
+            "artix-7",
+            "xc7a35t",
+            "board",
+            "Single Part"
+          ]
+        }
+      }
+    ]
+  },
+  "_major": 1,
+  "_minor": 0
+}
